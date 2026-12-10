@@ -78,3 +78,6 @@ This is an educational cybersecurity prototype. Its dataset is small and illustr
 ## 👩‍💻 Developer
 
 Created as a Python and Cybersecurity project.
+## 🖥️ Application Preview
+
+![PhishGuard AI Demo](phishguard-demo.png.png)
